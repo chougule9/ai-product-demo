@@ -29,6 +29,13 @@ Key customer pain points include:
 
 The Personal Health Agent aims to reduce this coordination burden by providing a unified, personalized, and continuously adaptive wellness experience.
 
+View Product Demo & Case Study
+
+## Product Demo
+
+[▶ Watch Personal Health AI Agent Demo](./Pharma Health Assistant Weekly Meal and Workout Plan.mp4)
+
+
 ## 3. Product Capabilities
 
 | Capability | Description |
