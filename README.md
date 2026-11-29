@@ -33,8 +33,9 @@ View Product Demo & Case Study
 
 ## Product Demo
 
-[▶ Watch Personal Health AI Agent Demo](./Pharma Health Assistant Weekly Meal and Workout Plan.mp4)
+## Product Demo
 
+[▶ Watch Personal Health AI Agent Demo](./Pharma Health Assistant Weekly Meal and Workout Plan.mp4)
 
 ## 3. Product Capabilities
 
