@@ -33,8 +33,6 @@ View Product Demo & Case Study
 
 ## Product Demo
 
-## Product Demo
-
 [Watch Personal Health AI Agent Demo](https://github.com/chougule9/ai-product-demo/blob/main/Pharma%20Health%20Assistant%20Weekly%20Meal%20and%20Workout%20Plan.mp4)
 
 ## 3. Product Capabilities
