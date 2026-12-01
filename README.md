@@ -29,12 +29,6 @@ Key customer pain points include:
 
 The Personal Health Agent aims to reduce this coordination burden by providing a unified, personalized, and continuously adaptive wellness experience.
 
-View Product Demo & Case Study
-
-## Product Demo
-
-[Watch Personal Health AI Agent Demo](https://github.com/chougule9/ai-product-demo/blob/main/Pharma%20Health%20Assistant%20Weekly%20Meal%20and%20Workout%20Plan.mp4)
-
 ## 3. Product Capabilities
 
 | Capability | Description |
@@ -87,6 +81,13 @@ Its differentiation lies in combining:
 This project is an AI Product Management capstone prototype intended for general wellness planning and educational demonstration.
 
 It does not diagnose medical conditions, prescribe treatments, or replace qualified healthcare professionals. All test user profiles and simulated health measurements are synthetic. Live integrations, professional review services, and production-level clinical validation are outside the demonstrated scope unless explicitly identified.
+
+
+View Product Demo & Case Study
+
+## Product Demo
+
+[Watch Personal Health AI Agent Demo](https://www.youtube.com/watch?v=czhIC1BRpWg)
 
 ## 7. Skills Demonstrated
 
